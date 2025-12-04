@@ -1,0 +1,95 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Musa Ahmad — Portfolio</title>
+  <style>
+    :root{--bg:#f6f7fb;--card:#fff;--accent:#2563eb;--muted:#6b7280}
+    *{box-sizing:border-box;font-family:Inter,ui-sans-serif,system-ui,Arial}
+    body{margin:0;background:var(--bg);color:#111}
+    .container{max-width:900px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .avatar{width:86px;height:86px;border-radius:12px;object-fit:cover;border:3px solid rgba(0,0,0,0.06)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    nav{margin-top:18px;display:flex;gap:8px}
+    nav a{padding:8px 12px;background:var(--card);border-radius:10px;text-decoration:none;color:var(--accent);font-weight:600}
+    section.card{background:var(--card);border-radius:12px;padding:18px;margin-top:18px;box-shadow:0 6px 18px rgba(20,20,50,0.06)}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .proj{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(0,0,0,0.01),transparent)}
+    .proj h3{margin:0 0 6px;font-size:1rem}
+    .proj p{margin:0;color:var(--muted);font-size:0.92rem}
+    .actions{display:flex;gap:8px;margin-top:12px}
+    .btn{padding:8px 12px;border-radius:8px;text-decoration:none;background:var(--accent);color:white;font-weight:600}
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:0.92rem}
+    /* responsive tweaks */
+    @media (max-width:520px){header{flex-direction:column;align-items:flex-start}.avatar{width:74px;height:74px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="ME.jpg" alt="My photo" class="avatar" id="avatar">
+      <div>
+        <h1 id="my-name">Muhammad Musa Ahmad</h1>
+        <p class="lead" id="my-role">Student of BSAI at NUST</p>
+        <nav>
+          <a href="#about">About</a>
+          <a href="Hobbies and skills">Hobbies and skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p id="about-text">My name is Muhammad Musa Ahmad . I am a student of BSAI from NUST . I am currently in my 1st semester . I am from Faisalabad . I have passed mt FCS with 93% in science and matric with 96%. I am 19 years old . Previously I am studied from Punjab colleges for FCS and The Educators for Matric.Now i doing AI because i thinks that in next 5-10 years our all workings will be dependent on AI and I also had interest about neurology and AI is similer to AI ,so i moved towards AI and its going all good for me .My future goal to modify usage of AI for the beterment of humans .</p>
+    </section>
+
+    <section id="Hobbies and skills" class="card">
+      <h2>Hobbies and skills</h2>
+      <div class="cards">
+        <div class="Hobbies and skills">
+          <h3>HOBBIES</h3>
+          <li>
+            <p>Following are my Hobbies:<br></p>
+            <ul>Traveling</ul>
+            <ul>Gardening</ul>
+            <ul>Singing</ul>
+            <ul>Spending quality time wuth Friends</ul>
+          </li>
+        <div class="Hobbies and skills">
+          <h3>SKILS</h3>
+          <li>
+            <p>Following are my Skills and some languages that I can speak: <br></p>
+            <ul>C++</ul>
+            <ul>HTML</ul>
+            <ul>CSS</ul>
+            <ul>Time Management </ul>
+            <ul>English</ul>
+            <ul>Urdu</ul>
+            <ul>Can read and understand some Arabic</ul>
+          </li>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>If you'd like to work with me, email: <a href="mailto:musa477ahmad@gmail.com id="email">musa477ahmad@gmail.com</a></p>
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/musa-ahmad-18b559372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> <span id="name-footer">Your Name</span>. Built with HTML &amp; CSS.</p>
+    </footer>
+  </div>
+
+  <script>
+    // ONE small JS line: auto-fill current year (safe, optional)
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
